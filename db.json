@@ -3,8 +3,8 @@
     { "id": 1, "email": "test@care.com", "password": "password", "token": "fake-jwt-token" }
   ],
   "items": [
-    { "id": 1, "name": "Item 1", "description": "This is item 1 description" },
-    { "id": 2, "name": "Item 2", "description": "This is item 2 description" },
-    { "id": 3, "name": "Item 3", "description": "This is item 3 description" }
+    { "id": 1, "name": "Health Report", "description": "Daily report summary" },
+    { "id": 2, "name": "Heart Monitor", "description": "Monitor heart activity" },
+    { "id": 3, "name": "BP Tracker", "description": "Blood pressure monitoring" }
   ]
 }
