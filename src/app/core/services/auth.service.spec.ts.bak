@@ -1,0 +1,5 @@
+describe('AuthService (placeholder)', () => {
+  it('should have tests - add your tests here', () => {
+    expect(true).toBeTrue();
+  });
+});

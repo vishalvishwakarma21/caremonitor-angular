@@ -1,0 +1,51 @@
+{
+  "name": "caremonitor-angular-challenge",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve --open",
+    "build": "ng build",
+    "test": "ng test",
+    "lint": "ng lint",
+    "e2e": "ng e2e",
+    "serve:api": "node server.js"
+  },
+  "dependencies": {
+    "@angular/animations": "^16.2.0",
+    "@angular/common": "^16.2.0",
+    "@angular/compiler": "^16.2.0",
+    "@angular/core": "^16.2.0",
+    "@angular/forms": "^16.2.0",
+    "@angular/material": "^16.2.0",
+    "@angular/platform-browser": "^16.2.0",
+    "@angular/platform-browser-dynamic": "^16.2.0",
+    "@angular/router": "^16.2.0",
+    "@ngrx/component-store": "^16.0.0",
+    "body-parser": "^2.2.0",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "http-proxy-middleware": "^3.0.5",
+    "ngx-cookie-service": "^16.0.0",
+    "rxjs": "~7.8.0",
+    "tslib": "^2.5.0",
+    "zone.js": "~0.13.0"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^16.2.12",
+    "@angular/cli": "^19.2.19",
+    "@angular/compiler-cli": "^16.2.0",
+    "@types/jasmine": "^5.1.12",
+    "jasmine-core": "^5.12.1",
+    "json-server": "^1.0.0-beta.3",
+    "karma": "^6.4.4",
+    "karma-chrome-launcher": "^3.2.0",
+    "karma-jasmine": "^5.1.0",
+    "typescript": "~5.1.6"
+  },
+  "description": "This is a **minimal scaffold** for the CareMonitor Angular interview challenge. It includes: - Login (cookie-based token stored using `ngx-cookie-service`) - HTTP interceptor to attach token - Lazy-loaded `items` feature module - Component Store usage for items list - Basic Angular Material UI",
+  "main": "login-server.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
